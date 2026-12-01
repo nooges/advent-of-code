@@ -19,7 +19,14 @@ fn part1(input: &str) -> u32 {
 }
 
 fn part2(input: &str) -> u32 {
-    0
+    let data = parse_input(input);
+    data
+        .into_iter()
+        .counts()
+        .iter()
+        .k_smallest_by_key(3, |&(_, &count)| count)
+        .map(|(n, _)| *n as u32)
+        .product()
 }
 
 fn main() -> std::io::Result<()> {
