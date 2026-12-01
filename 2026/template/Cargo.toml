@@ -1,0 +1,11 @@
+[package]
+name = "aoc2026_dayxx"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aoc2026_utils = { path = "../utils" }
+
+[[bin]]
+name = "dayxx"
+path = "main.rs"

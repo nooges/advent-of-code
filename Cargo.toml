@@ -52,5 +52,7 @@ members = [
     "2025/day11",
     "2025/day12",
     "2025/utils",
+    "2026/day1",
+    "2026/utils",
 ]
 resolver = "2"
